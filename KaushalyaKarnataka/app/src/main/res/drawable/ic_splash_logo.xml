@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+
+    <!-- Wrench icon (simplified) -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M38,32 L44,38 L42,40 L36,34 Z
+                          M44,38 L66,60 L64,62 L42,40 Z
+                          M66,60 L70,64 L68,70 L62,68 L60,62 L64,62 Z" />
+
+    <!-- Star accent -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M68,32 L70,38 L76,38 L71,42 L73,48 L68,44 L63,48 L65,42 L60,38 L66,38 Z" />
+</vector>

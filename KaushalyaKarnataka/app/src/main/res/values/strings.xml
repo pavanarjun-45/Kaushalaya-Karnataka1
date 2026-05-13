@@ -1,0 +1,104 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Kaushalya Karnataka</string>
+    <string name="app_tagline">Your Local Skill Showcase</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Connecting skilled workers\nwith local communities</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="btn_login">Sign In</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="sign_up">Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+
+    <!-- Register -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join Kaushalya Karnataka</string>
+    <string name="name_hint">Full Name</string>
+    <string name="email_or_phone_hint">Email or Phone Number</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="btn_register">Create Account</string>
+    <string name="have_account">Already have an account? </string>
+    <string name="sign_in">Sign In</string>
+
+    <!-- Validation -->
+    <string name="error_empty_name">Please enter your full name</string>
+    <string name="error_empty_email">Please enter your email or phone</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_invalid_phone">Please enter a valid 10-digit phone number</string>
+    <string name="error_empty_password">Please enter a password</string>
+    <string name="error_password_length">Password must be at least 6 characters</string>
+    <string name="error_empty_confirm">Please confirm your password</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_login_failed">Login failed. Check your credentials.</string>
+    <string name="error_register_failed">Registration failed. Please try again.</string>
+    <string name="error_email_in_use">This email is already registered.</string>
+    <string name="error_network">Network error. Check your connection.</string>
+
+    <!-- Dashboard / Home -->
+    <string name="dashboard_welcome">Welcome, %1$s!</string>
+    <string name="dashboard_subtitle">Find skilled workers near you</string>
+    <string name="btn_logout">Logout</string>
+    <string name="logout_confirm_title">Logout</string>
+    <string name="logout_confirm_msg">Are you sure you want to logout?</string>
+    <string name="search_hint">Search by name or skill…</string>
+    <string name="all_categories">All</string>
+    <string name="no_workers_found">No workers found.</string>
+
+    <!-- Worker -->
+    <string name="hire_me">Hire Me</string>
+    <string name="add_worker">+ Add Worker</string>
+    <string name="edit_worker">Edit Worker</string>
+    <string name="worker_portfolio">Portfolio</string>
+    <string name="services">Services</string>
+    <string name="reviews">Reviews</string>
+    <string name="add_review">Add Review</string>
+    <string name="verified">✓ Verified</string>
+    <string name="hire_call_message">Calling request sent! %1$s will be notified.</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="worker_name_hint">Worker Name</string>
+    <string name="category_hint">Category (e.g. Electrician)</string>
+    <string name="location_hint">Location (e.g. Mysuru)</string>
+    <string name="experience_hint">Experience (e.g. 5 years)</string>
+    <string name="description_hint">Description (skills, work details…)</string>
+    <string name="price_hint">Price / Rate (e.g. ₹500 per day)</string>
+    <string name="bio_hint">Short Bio</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="add_service">+ Add Service</string>
+    <string name="service_name_hint">Service Name</string>
+    <string name="service_price_hint">Price (₹)</string>
+    <string name="add_photo">+ Add Photo</string>
+    <string name="review_hint">Write your review…</string>
+    <string name="submit_review">Submit Review</string>
+    <string name="no_reviews">No reviews yet. Be the first!</string>
+    <string name="delete">Delete</string>
+    <string name="worker_detail">Worker Profile</string>
+    <string name="review_wall_title">Review Wall</string>
+    <string name="content_description_worker_photo">Worker photo</string>
+    <string name="content_description_portfolio_photo">Portfolio photo</string>
+    <string name="reset_password_sent">Password reset email sent. Check your inbox.</string>
+    <string name="basic_information">Basic Information</string>
+    <string name="mark_as_verified">Mark as Verified Worker</string>
+    <string name="or_divider">OR</string>
+    <string name="your_rating">Your Rating</string>
+    <string name="worker_saved">Worker saved successfully!</string>
+    <string name="worker_updated">Worker profile updated!</string>
+    <string name="worker_save_failed">Failed to save worker. Please try again.</string>
+    <string name="error_empty_worker_name">Please enter the worker name</string>
+    <string name="error_empty_category">Please select a category</string>
+    <string name="error_empty_location">Please enter the location</string>
+    <string name="error_empty_experience">Please enter years of experience</string>
+    <string name="error_empty_description">Please enter a description</string>
+    <string name="error_empty_price">Please enter the price or rate</string>
+    <string name="error_empty_phone">Please enter a phone number</string>
+    <string name="error_invalid_phone_worker">Enter a valid 10-digit phone number</string>
+    <string name="saving">Saving…</string>
+    <string name="section_worker_details">Worker Details</string>
+    <string name="section_contact_pricing">Contact &amp; Pricing</string>
+</resources>
